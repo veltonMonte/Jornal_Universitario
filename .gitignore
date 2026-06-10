@@ -1,0 +1,18 @@
+# Node
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+
+# Java / Maven
+/backend/target/
+/backend/.idea/
+/backend/.settings/
+/backend/*.iml
+
+# Editor
+/.DS_Store
+*.log
